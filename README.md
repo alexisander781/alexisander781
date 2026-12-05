@@ -1,7 +1,7 @@
 # Alexis Anderson
 Hello and welcome to my GitHub portfolio.
 
-I am a graduated of Tuskegee University with a B.S. in Mathematics and currently pursuing a master's degree in data science at Belhaven University. My academic and professional interests include data analytics, predictive modeling, machine learning, statistical research, and data visualization. 
+I am a graduate of Tuskegee University with a Bachelor of Science in Mathematics and currently pursuing a Master of Science in Data Science at Belhaven University. My academic and professional interests span data analytics, predictive modeling and analysis, machine learning, statistical research, and data visualization. 
 
 Through my coursework, class projects, and participation in the Argonne National Laboratory High-Performance Computing (HPC) Bootcamp, I have gained experience using Python and R to analyze data, build statistical models, and communicate insights through meaningful visualizations. My experiences have strengthened my analytical, computational, and research skills while exposing me to high-performance computing applications in data-intensive environments.
 
