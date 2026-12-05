@@ -27,5 +27,5 @@ Through my coursework, class projects, and participation in the Argonne National
 I am actively seeking opportunities to collaborate on research projectss, data science intiatives, and entry-level internships or jobs that will allow me to apply analytical and problem-solving skills to real-world challenges.
 
 # Contact Information
-Email: alexisander781@gmail.com
-LinkedIn (see profile for link)
+- Email: alexisander781@gmail.com
+- LinkedIn Page
